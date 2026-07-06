@@ -2,6 +2,8 @@
 
 Central REST API server providing shared database schemas, calculation routes, and model persistence.
 
+* **Target Framework:** `net10.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Serilog](https://github.com/ZiolkowskiJakub/DiGi.Serilog/wiki)
