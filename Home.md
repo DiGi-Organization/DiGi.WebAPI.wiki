@@ -1,5 +1,3 @@
-# DiGi.WebAPI Wiki
-
 Central REST API server providing shared database schemas, calculation routes, and model persistence.
 
 * **Target Framework:** `net10.0`
